@@ -2,6 +2,16 @@
 
 An ultrasonic parking prototype with three distance zones, a buzzer and a 16×2 display. A separate Python simulator lets you explore the interface without hardware.
 
+## Demos
+
+[Watch the parking test with sound (MP4, 12 seconds)](./parking.mp4)
+
+The buzzer beeps faster as the car approaches the sensor.
+
+![Simulator changing from green to yellow to red as distance decreases](./simulator.gif)
+
+*Simulator playback at 1.65× speed.*
+
 ## Try the simulator
 
 With Python 3 and Tkinter installed, run these commands from the repository root:
@@ -25,3 +35,4 @@ Open **parking_assistant/parking_assistant.ino** in Arduino IDE. Install **hd447
 The sketch filters ultrasonic readings and uses a 5 cm hysteresis band around 100 cm and 40 cm. Approaching an obstacle from the green zone, the indicator changes to yellow below 95 cm and red below 35 cm. Moving away, it returns to yellow above 45 cm and green above 105 cm.
 
 Designed for tabletop demonstrations. Do not rely on it for vehicle manoeuvres.
+
